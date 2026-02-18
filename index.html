@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="et">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Geometry Dash - Valmis Mäng</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="wrap">
+    <canvas id="game" width="1000" height="500"></canvas>
+    <div id="ui">
+      <div id="hud">
+        <div id="score">Skor: 0</div>
+        <div id="highscore">Parim: 0</div>
+      </div>
+      <div id="overlay" class="hidden">
+        <div id="gameovertext">Mäng läbi!</div>
+        <div id="finalscore">Skor: 0</div>
+        <div id="restarttext">Vajuta SPACE või kliki uuesti alustamiseks</div>
+      </div>      <div id="menu" class="hidden">
+        <div id="menu-title">GEOMETRY DASH</div>
+        <div id="menu-subtitle">Vali level</div>
+        <div id="level-buttons">
+          <button class="level-btn" data-level="1">🟨 Level 1<br><small>Kerge</small></button>
+          <button class="level-btn" data-level="2">🟧 Level 2<br><small>Keskmise</small></button>
+          <button class="level-btn" data-level="3">🔴 Level 3<br><small>Raske</small></button>
+          <button class="level-btn" data-level="4">⚫ Level 4<br><small>Ääretu</small></button>
+        </div>
+        <div id="menu-footer">ESC - peamenüüsse tagasi</div>
+      </div>    </div>
+  </div>
+  <script src="game.js"></script>
+</body>
+</html>
